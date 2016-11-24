@@ -13,3 +13,8 @@ start nginx
 
 ### Control
 `nginx -s [ stop | quit | reopen | reload ]`
+
+### Start NGINX
+Start NGINX using the command `start nginx`. To verify that NGINX is running go to `http://127.0.0.1/`
+
+![NGINX running](https://github.com/eislas/wiki/blob/master/images/nginx%20init%2001.png)
