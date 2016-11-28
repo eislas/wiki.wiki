@@ -19,6 +19,6 @@ Start NGINX using the command `start nginx`. To verify that NGINX is running go 
 
 ![NGINX running](https://github.com/eislas/wiki/blob/master/images/nginx%20init%2001.png)
 
-For starting NGINX with an specific configuration file use the following command. The `-t` parameter tells NGINX just to test the configuration file.
+For starting NGINX with a specific configuration file use the following command. The `-t` parameter tells NGINX just to test the configuration file.
 
 `start nginx [-t] -c filename`
