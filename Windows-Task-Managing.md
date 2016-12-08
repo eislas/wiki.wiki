@@ -9,13 +9,13 @@ To list running tasks use:
 ## Kill tasks
 To kill task by PID use:
 ```
->taskkill /PID <task PID>
+> taskkill /PID <task PID>
 ```
 To kill task by image name use:
 ```
->taskkill /IM <image name>
+> taskkill /IM <image name>
 ```
 To kill the process forcefully use the `/f` parameter, e.g.:
 ```
->task kill /im nginx.exe /f
+> task kill /im nginx.exe /f
 ```
