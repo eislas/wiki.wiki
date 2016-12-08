@@ -1,4 +1,4 @@
-# Install NGINX on Windows
+## Install NGINX on Windows
 
  Go to [NGINX webpage](https://www.nginx.com/resources/wiki/) for more information.
 
@@ -22,3 +22,8 @@ Start NGINX using the command `start nginx`. To verify that NGINX is running go 
 For starting NGINX with a specific configuration file use the following command. The `-t` parameter tells NGINX just to test the configuration file.
 
 `start nginx [-t] -c filename`
+
+### Examples
+Run NGINX with a custom config file.
+
+`start nginx -c ./conf/custom.nginx.conf`
